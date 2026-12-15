@@ -1,0 +1,35 @@
+name: Build contribution city
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/city.yml"
+
+permissions:
+  contents: write
+
+concurrency: city
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the city
+        run: python3 scripts/contributions.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_USER: ${{ github.repository_owner }}
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/city.svg assets/still/city.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Rebuild contribution city"
+          git pull --rebase
+          git push

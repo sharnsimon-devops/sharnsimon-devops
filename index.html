@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharn Simon, Cloud &amp; DevOps Engineer</title>
+<meta name="description" content="Cloud and DevOps Engineer in London. When deployments fail, queries crawl or cloud bills climb, I find the cause and fix it properly.">
+<meta name="theme-color" content="#1727D6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23F0FFA8' d='M5 0l5 2.5L5 5 0 2.5z'/%3E%3Cpath fill='%23D2FF3C' d='M0 2.5L5 5v5L0 7.5z'/%3E%3Cpath fill='%238DBE0C' d='M10 2.5L5 5v5l5-2.5z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(fonts/unbounded-700.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-display:swap;src:url(fonts/instrument-sans-500.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:700;font-display:swap;src:url(fonts/instrument-sans-700.woff2) format("woff2")}
+:root{--blue:#1727D6;--ink:#0A1168;--lime:#D2FF3C;--pale:#D5DBFF;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--blue);color:#fff;font:500 1.125rem/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+a:hover{color:var(--lime)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+h1,h2,h3,.n{font-family:Unbounded,system-ui,sans-serif;font-weight:700;text-wrap:balance}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h2{font-size:clamp(1.6rem,4.4vw,2.6rem);line-height:1.15;margin-bottom:1.6rem}
+h3{font-size:1.1rem;line-height:1.35}
+ul,ol{list-style:none;padding:0}
+section{padding-top:clamp(72px,11vw,128px)}
+img{display:block;width:100%;height:auto}
+.scene{perspective:1100px}
+.scene picture{display:block;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s ease-out}
+.hero{max-width:980px;margin:0 auto}
+.keys{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:20px}
+.key{font:700 1rem/1 Unbounded,system-ui,sans-serif;text-decoration:none;padding:18px 30px;border-radius:16px;background:var(--lime);color:var(--ink);box-shadow:0 9px 0 #7FA80F;transition:transform .12s,box-shadow .12s}
+.key:hover{color:var(--ink);transform:translateY(3px);box-shadow:0 6px 0 #7FA80F}
+.key:active{transform:translateY(9px);box-shadow:0 0 0 #7FA80F}
+.key.b{background:#fff;box-shadow:0 9px 0 #93A0FA}.key.b:hover{box-shadow:0 6px 0 #93A0FA}.key.b:active{box-shadow:0 0 0 #93A0FA}
+.intro{padding-top:clamp(56px,8vw,88px);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,72px);align-items:start}
+.intro>p{font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.45;text-wrap:pretty}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;font-size:1rem;line-height:1.5}
+dt{color:var(--lime);font-weight:700}
+p{max-width:62ch}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(28px,5vw,64px);margin:32px 0 40px}
+.wins li{display:grid;grid-template-columns:2.6rem 1fr;gap:8px}
+.n{font-size:1.7rem;line-height:1.1;color:var(--lime)}
+.wins p,.proj p{margin-top:8px;color:var(--pale);font-size:1.0625rem}
+.wins .at,.proj .at{color:#fff;font-size:.95rem}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(24px,4vw,48px)}
+.stacked{display:grid;gap:8px}
+dl.small{display:none}
+footer{background:var(--lime);color:var(--ink);margin-top:clamp(72px,11vw,128px);padding:clamp(48px,8vw,88px) 0}
+footer h2{margin-bottom:.8rem}
+footer .keys{justify-content:flex-start;margin-top:32px}
+footer .key,footer .key:hover{background:var(--ink);color:#fff}
+footer .key{box-shadow:0 9px 0 #7FA80F}
+footer :focus-visible{outline-color:var(--ink)}
+@media(max-width:760px){.intro,.wins,.proj{grid-template-columns:1fr}dl.small{display:grid;margin-top:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>Sharn Simon, Cloud &amp; DevOps Engineer</h1>
+<div class="hero"><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.svg"><img src="assets/hero.svg" width="880" height="640" alt="Sharn Simon, Cloud and DevOps Engineer, London. A request passes a load balancer and an API, times out at Bedrock with a 504, gets fixed, and returns 200."></picture></div></div>
+<nav class="keys" aria-label="Contact"><a class="key" href="mailto:sharnjackson2002@gmail.com">Email me</a><a class="key b" href="https://www.linkedin.com/in/sharn-simon-21b954208/">LinkedIn</a><a class="key b" href="https://github.com/sharnsimon-devops">GitHub</a></nav>
+</header>
+<main class="wrap">
+<div class="intro">
+<p>I'm the engineer who starts in one lane and ends up tracing why deployments fail, why queries crawl and why the cloud bill keeps climbing. Different layer, same instinct: go to where it actually breaks and make sure it can't surprise anyone twice.</p>
+<dl>
+<dt>Now</dt><dd>Cloud &amp; DevOps Engineer, OG Careers, London<br>Research Volunteer, Backend &amp; Platform Engineer, ICRM, London</dd>
+<dt>Before</dt><dd>Centizen, India: Software Developer, promoted to DevOps Engineer</dd>
+<dt>Studied</dt><dd>MSc Cyber Security (Distinction), De Montfort University<br>BEng (Hons) Computer Science &amp; Engineering, St. Xavier's Catholic College</dd>
+<dt>Learning</dt><dd>CKA and Rust</dd>
+</dl>
+</div>
+<section><h2>Top achievements</h2><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/podium.svg"><img src="assets/podium.svg" width="880" height="484" alt="Podium. First: 504 to 200, AI timeouts traced and fixed. Second: 400+ patients, a live platform at three clinical camps. Third: AWS security, a whole architecture self-built." loading=lazy></picture></div><ol class="wins"><li><span class="n">1</span><div><h3>Fixed an AI product that kept timing out</h3><p>I followed one request from the load balancer through the API to Amazon Bedrock and found two causes: misaligned timeouts, and AI responses failing validation. I fixed both, then added health checks, request tracing and synthetic tests.</p><p class="at">OG Careers</p></div></li><li><span class="n">2</span><div><h3>Put a clinical platform into real use</h3><p>It has supported three clinical camps, with 400+ patients assessed by 60 clinicians. I own the infrastructure, database, backend and deployment.</p><p class="at">ICRM</p></div></li><li><span class="n">3</span><div><h3>Designed and built a company's whole AWS security architecture</h3><p>Multi-account, keyless deploys, org-wide audit logging and threat detection, with CIS benchmarks checked across every account.</p><p class="at">OG Careers</p></div></li><li><span class="n">4</span><div><h3>Lifted malware recall from 47.8% to 83.6%</h3><p>By pairing a static-analysis AI agent with one that detonates the sample in a sandbox, then checking both with rule-based code. Tested on 100 real samples.</p><p class="at">VERDICT, MSc dissertation</p></div></li><li><span class="n">5</span><div><h3>Cut the AWS bill 35%</h3><p>By mapping every app's architecture, then removing and consolidating what nobody needed.</p><p class="at">Centizen</p></div></li><li><span class="n">6</span><div><h3>Cut manual deployment effort 80%</h3><p>Connecting a store's custom domain took 2 to 3 hours by hand. I turned it into a self-service flow, used for 350 stores.</p><p class="at">Centizen</p></div></li><li><span class="n">7</span><div><h3>Dropped mail latency 40%</h3><p>By splitting the mail service out of a monolith, across 200+ tenants and 100k+ customers.</p><p class="at">Centizen</p></div></li><li><span class="n">8</span><div><h3>Made PostgreSQL queries 45% faster</h3><p>With indexing, raw SQL and stored procedures.</p><p class="at">Centizen</p></div></li></ol><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/results.svg"><img src="assets/results.svg" width="880" height="400" alt="AWS bill down 35 percent. Manual deployment effort down 80 percent. Mail service latency down 40 percent. Malware recall up from 47.8 to 83.6 percent." loading=lazy></picture></div></section>
+<section><h2>Projects</h2><ul class="proj"><li><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/verdict.svg"><img src="assets/verdict.svg" width="430" height="270" alt="A malware specimen being scanned inside a sandbox" loading=lazy></picture></div><h3>VERDICT</h3><p>Two AI agents investigate malware in a sandbox I built, and a non-AI layer checks their claims.</p><p class="at">Python, Anthropic API, MCP, Ghidra, CAPEv2, KVM/QEMU</p></li><li><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/gke-devsecops.svg"><img src="assets/gke-devsecops.svg" width="430" height="270" alt="A build passing through three security gates" loading=lazy></picture></div><h3><a href="https://github.com/sharnsimon-devops/GCP-DevSecOps-Pipeline">GKE DevSecOps</a></h3><p>A delivery pipeline where every build is scanned and signed off before it runs.</p><p class="at">Terraform, Jenkins, GitHub Actions, Checkov, Trivy, Helm, Istio, Binary Authorization</p></li><li><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/paycore.svg"><img src="assets/paycore.svg" width="430" height="270" alt="Payments dropping into a walled vault" loading=lazy></picture></div><h3><a href="https://github.com/sharnsimon-devops/PayCore">PayCore</a></h3><p>Portfolio build of PCI-DSS-grade payment infrastructure on AWS.</p><p class="at">Terraform, EKS, WAF, KMS, CloudTrail</p></li><li><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/resume-builder.svg"><img src="assets/resume-builder.svg" width="430" height="270" alt="A tailored CV printing out" loading=lazy></picture></div><h3><a href="https://resume.theogkindom.org">AI Resume Builder</a></h3><p>Live app. One agent tailors the CV, a second checks its work.</p><p class="at">MCP server on AWS Bedrock</p></li></ul></section>
+<section><h2>The stack</h2><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/stack.svg"><img src="assets/stack.svg" width="880" height="580" alt="Cloud: AWS, Azure, GCP. Platform: Kubernetes, Docker, Terraform, Helm. Delivery: GitHub Actions, Jenkins, Argo CD, Grafana. Data: PostgreSQL, Aurora, DynamoDB. Code: Python, Node.js, SQL, Bash, PowerShell." loading=lazy></picture></div><dl class="small"><dt>Cloud</dt><dd>AWS, Azure, GCP</dd><dt>Platform</dt><dd>Kubernetes, Docker, Terraform, Helm</dd><dt>Delivery</dt><dd>GitHub Actions, Jenkins, Argo CD, Grafana</dd><dt>Data</dt><dd>PostgreSQL, Aurora, DynamoDB</dd><dt>Code</dt><dd>Python, Node.js, SQL, Bash, PowerShell</dd></dl></section>
+<section><h2>Commits and contributions</h2><div class="stacked"><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/commits.svg"><img src="assets/commits.svg" width="880" height="440" alt="Commits per month over the last year, updated nightly" loading=lazy></picture></div><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/contributions.svg"><img src="assets/contributions.svg" width="880" height="440" alt="A year of contributions, one tower per active day, updated nightly" loading=lazy></picture></div></div></section>
+<section><h2>Everything so far, as a city</h2><div class="scene" data-tilt><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/city.svg"><img src="assets/city.svg" width="880" height="540" alt="A 3D city: BEng, Centizen, MSc, ICRM and OG Careers along the main street, with VERDICT, GKE DevSecOps, PayCore and AI Resume Builder in front." loading=lazy></picture></div></section>
+</main>
+<footer><div class="wrap"><h2>Something breaking?</h2><p>Open to Cloud, DevOps, Platform and SRE roles in the UK. Available immediately.</p><div class="keys"><a class="key" href="mailto:sharnjackson2002@gmail.com">Email me</a><a class="key" href="https://www.linkedin.com/in/sharn-simon-21b954208/">LinkedIn</a></div></div></footer>
+<script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
+document.querySelectorAll('[data-tilt]').forEach(el=>{
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();
+    el.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*7+'deg');
+    el.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*6+'deg')});
+  el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')})});
+</script>
+</body>
+</html>

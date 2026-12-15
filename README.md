@@ -38,10 +38,10 @@ I'm the engineer who starts in one lane and ends up tracing why deployments fail
 <table>
   <tr>
     <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/verdict.svg"><img src="assets/verdict.svg" width="100%" alt="A malware specimen being scanned inside a sandbox"></picture><br><br><b>VERDICT</b><br>Two AI agents investigate malware in a sandbox I built, and a non-AI layer checks their claims.<br><br><sub>Python, Anthropic API, MCP, Ghidra, CAPEv2, KVM/QEMU</sub></td>
-    <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/gke-devsecops.svg"><img src="assets/gke-devsecops.svg" width="100%" alt="A build passing through three security gates"></picture><br><br><b>GKE DevSecOps</b><br>A delivery pipeline where every build is scanned and signed off before it runs.<br><br><sub>Terraform, Jenkins, GitHub Actions, Checkov, Trivy, Helm, Istio, Binary Authorization</sub></td>
+    <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/gke-devsecops.svg"><img src="assets/gke-devsecops.svg" width="100%" alt="A build passing through three security gates"></picture><br><br><b><a href="https://github.com/sharnsimon-devops/GCP-DevSecOps-Pipeline">GKE DevSecOps</a></b><br>A delivery pipeline where every build is scanned and signed off before it runs.<br><br><sub>Terraform, Jenkins, GitHub Actions, Checkov, Trivy, Helm, Istio, Binary Authorization</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/paycore.svg"><img src="assets/paycore.svg" width="100%" alt="Payments dropping into a walled vault"></picture><br><br><b>PayCore</b><br>Portfolio build of PCI-DSS-grade payment infrastructure on AWS.<br><br><sub>Terraform, EKS, WAF, KMS, CloudTrail</sub></td>
+    <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/paycore.svg"><img src="assets/paycore.svg" width="100%" alt="Payments dropping into a walled vault"></picture><br><br><b><a href="https://github.com/sharnsimon-devops/PayCore">PayCore</a></b><br>Portfolio build of PCI-DSS-grade payment infrastructure on AWS.<br><br><sub>Terraform, EKS, WAF, KMS, CloudTrail</sub></td>
     <td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/resume-builder.svg"><img src="assets/resume-builder.svg" width="100%" alt="A tailored CV printing out"></picture><br><br><b><a href="https://resume.theogkindom.org">AI Resume Builder</a></b><br>Live app. One agent tailors the CV, a second checks its work.<br><br><sub>MCP server on AWS Bedrock</sub></td>
   </tr>
 </table>
@@ -50,8 +50,12 @@ I'm the engineer who starts in one lane and ends up tracing why deployments fail
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/stack.svg"><img src="assets/stack.svg" width="100%" alt="Cloud: AWS, Azure, GCP. Platform: Kubernetes, Docker, Terraform, Helm. Delivery: GitHub Actions, Jenkins, Argo CD, Grafana. Data: PostgreSQL, Aurora, DynamoDB. Code: Python, Node.js, SQL, Bash, PowerShell."></picture>
 
+## Commits and contributions
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/commits.svg"><img src="assets/commits.svg" width="100%" alt="Commits per month over the last year, updated nightly"></picture>
+<br><br>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/contributions.svg"><img src="assets/contributions.svg" width="100%" alt="A year of contributions, one tower per active day, updated nightly"></picture>
+
 ## Everything so far, as a city
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/city.svg"><img src="assets/city.svg" width="100%" alt="A 3D city: BEng, Centizen, MSc, ICRM and OG Careers along the main street, with VERDICT, GKE DevSecOps, PayCore and AI Resume Builder in front."></picture>
-
-<sub>Every scene here is 3D drawn by <a href="scripts/voxel.py">a small Python engine</a> that bakes each camera angle into SVG, because READMEs can't run JavaScript.</sub>

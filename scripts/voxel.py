@@ -239,7 +239,9 @@ def discrete(attr, steps, dur):
             f'keyTimes="{";".join(f"{t:g}" for t, _ in steps)}" values="{";".join(str(v) for _, v in steps)}"/>')
 
 
-def svg(w, h, title, body, bg=BG, radius=22):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img">'
-            f'<title>{title}</title><clipPath id="c"><rect width="{w}" height="{h}" rx="{radius}"/></clipPath>'
+def svg(w, h, title, body, bg=BG, top=0, bottom=0):
+    """top and bottom are corner radii. Panels stretch to their box so stacked ones meet without a seam."""
+    d = (f"M0 {top}Q0 0 {top} 0H{w - top}Q{w} 0 {w} {top}V{h - bottom}Q{w} {h} {w - bottom} {h}H{bottom}Q0 {h} 0 {h - bottom}z")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" preserveAspectRatio="none" role="img">'
+            f'<title>{title}</title><clipPath id="c"><path d="{d}"/></clipPath>'
             f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{bg}"/>{body}</g></svg>')
